@@ -1,7 +1,7 @@
 {
   "name": "@percy/appium-app",
   "description": "Appium client library for visual testing with Percy",
-  "version": "2.1.2-beta.1",
+  "version": "2.1.2-beta.2",
   "license": "MIT",
   "author": "Perceptual Inc.",
   "repository": {
@@ -24,8 +24,7 @@
     "node": ">=14"
   },
   "publishConfig": {
-    "access": "public",
-    "tag": "beta"
+    "access": "public"
   },
   "scripts": {
     "lint": "eslint --ignore-path .gitignore .",
